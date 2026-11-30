@@ -27,6 +27,8 @@ An empty field means the manufacturer does not state it. We never fill in a valu
 - Prices in dollars are US shop prices, prices in euros are European shop prices.
 - The price log starts on the first date in data/price-history.csv. We know nothing before that.
 
+A snapshot of 30 November 2026 is also on Kaggle: https://www.kaggle.com/datasets/rentfatbike/electric-fat-bikes-specs-and-prices (not updated automatically; this repository is).
+
 ## Licence and how to cite
 
 Creative Commons Attribution 4.0 (CC BY 4.0), see LICENSE. You may use the data commercially if you give credit.
