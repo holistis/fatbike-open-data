@@ -1,0 +1,17 @@
+cff-version: 1.2.0
+message: "If you use this dataset, please cite it as below and add the check date of any price you quote."
+title: "Electric fat bikes: specs and prices (open data)"
+type: dataset
+authors:
+  - name: "RentFatBike.com"
+    website: "https://rentfatbike.com/"
+repository-code: "https://github.com/holistis/fatbike-open-data"
+url: "https://rentfatbike.com/open-data/"
+license: CC-BY-4.0
+keywords:
+  - fat bike
+  - electric bike
+  - e-bike
+  - open data
+  - price history
+abstract: "Manufacturer specifications and dated shop prices of electric fat bikes, as JSON and CSV, plus a daily price log. Manufacturer figures, not independent measurements."
