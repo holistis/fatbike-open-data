@@ -1,0 +1,485 @@
+{
+ "name": "RentFatBike.com fat bike rental providers (Netherlands)",
+ "license": "CC BY 4.0, attribute to RentFatBike.com with a link to https://rentfatbike.com/open-data/",
+ "note": "Each provider is checked every day on its own site and listed only while its page mentions fat bikes for rent next to a rental word. electric_fat_bike_mentioned is yes only when the page says e-fatbike or electric fat bike. No prices: most providers show them only while booking.",
+ "updated": "2026-11-30",
+ "providers": [
+  {
+   "name": "Scooter Huren Terschelling (Wiegman)",
+   "place": "Terschelling",
+   "region": "terschelling",
+   "url": "https://www.scooterhurenterschelling.nl/direct-een-fat-bike-reserveren/",
+   "electric_fat_bike_mentioned": "yes",
+   "first_seen": "2026-11-30",
+   "last_checked": "2026-11-30"
+  },
+  {
+   "name": "Scooter Huren Zeeland",
+   "place": "Yerseke, Zeeland",
+   "region": "zeeland",
+   "url": "https://www.scooterhurenzeeland.nl/huren/e-fatbike/",
+   "electric_fat_bike_mentioned": "yes",
+   "first_seen": "2026-11-30",
+   "last_checked": "2026-11-30"
+  },
+  {
+   "name": "Rent & Event",
+   "place": "Nederland",
+   "region": "",
+   "url": "https://rent-event.nl/",
+   "electric_fat_bike_mentioned": "yes",
+   "first_seen": "2026-11-30",
+   "last_checked": "2026-11-30"
+  },
+  {
+   "name": "Breezytracks (STOER Bikes)",
+   "place": "Nederland en Spanje",
+   "region": "",
+   "url": "https://breezytracks.com/",
+   "electric_fat_bike_mentioned": "yes",
+   "first_seen": "2026-11-30",
+   "last_checked": "2026-11-30"
+  },
+  {
+   "name": "Texeltours (Texel Cruiser)",
+   "place": "Oudeschild, Texel",
+   "region": "",
+   "url": "https://texeltours.nl/fatbike-huren-texel/",
+   "electric_fat_bike_mentioned": "yes",
+   "first_seen": "2026-11-30",
+   "last_checked": "2026-11-30"
+  },
+  {
+   "name": "Fietsen op Texel",
+   "place": "Texel",
+   "region": "",
+   "url": "https://fietsenoptexel.nl/fietsen/fatbike/",
+   "electric_fat_bike_mentioned": "unknown",
+   "first_seen": "2026-11-30",
+   "last_checked": "2026-11-30"
+  },
+  {
+   "name": "Solexverhuur Texel (SCOOTERTEXEL)",
+   "place": "Den Burg, Texel",
+   "region": "",
+   "url": "https://www.solexverhuurtexel.nl/verhuur",
+   "electric_fat_bike_mentioned": "yes",
+   "first_seen": "2026-11-30",
+   "last_checked": "2026-11-30"
+  },
+  {
+   "name": "Fietsverhuur Texel",
+   "place": "Texel",
+   "region": "",
+   "url": "https://fietsverhuurtexel.nl/",
+   "electric_fat_bike_mentioned": "unknown",
+   "first_seen": "2026-11-30",
+   "last_checked": "2026-11-30"
+  },
+  {
+   "name": "Kitesurfen op Terschelling",
+   "place": "Terschelling",
+   "region": "terschelling",
+   "url": "https://www.kitesurfen-op-terschelling.nl/product/fatbike-daghuur/",
+   "electric_fat_bike_mentioned": "yes",
+   "first_seen": "2026-11-30",
+   "last_checked": "2026-11-30"
+  },
+  {
+   "name": "Fietsverhuur Nobel",
+   "place": "Ameland",
+   "region": "ameland",
+   "url": "https://www.fietsverhuur.nu/fietsen/fatbikes/",
+   "electric_fat_bike_mentioned": "yes",
+   "first_seen": "2026-11-30",
+   "last_checked": "2026-11-30"
+  },
+  {
+   "name": "Behind the Beach",
+   "place": "Zandvoort",
+   "region": "zandvoort",
+   "url": "https://www.behindthebeach.nl/fatbike",
+   "electric_fat_bike_mentioned": "yes",
+   "first_seen": "2026-11-30",
+   "last_checked": "2026-11-30"
+  },
+  {
+   "name": "E-Glides / Spyder Wheelz Zandvoort",
+   "place": "Zandvoort",
+   "region": "zandvoort",
+   "url": "https://www.e-chopper-zandvoort.nl/",
+   "electric_fat_bike_mentioned": "yes",
+   "first_seen": "2026-11-30",
+   "last_checked": "2026-11-30"
+  },
+  {
+   "name": "Have Fun Events",
+   "place": "Voorhout",
+   "region": "noordwijk",
+   "url": "https://havefunevents.nl/events/elektrische-fiets-huren-bollenstreek-noordwijk",
+   "electric_fat_bike_mentioned": "yes",
+   "first_seen": "2026-11-30",
+   "last_checked": "2026-11-30"
+  },
+  {
+   "name": "Van der Valk Palace Hotel Noordwijk",
+   "place": "Noordwijk aan Zee",
+   "region": "noordwijk",
+   "url": "https://www.valknoordwijk.nl/en/facilities/fatbike",
+   "electric_fat_bike_mentioned": "unknown",
+   "first_seen": "2026-11-30",
+   "last_checked": "2026-11-30"
+  },
+  {
+   "name": "Fietsverhuur Zeeland",
+   "place": "Burgh-Haamstede",
+   "region": "zeeland",
+   "url": "https://www.fietsverhuurzeeland.nl/nl/fiets-huren-burgh-haamstede",
+   "electric_fat_bike_mentioned": "unknown",
+   "first_seen": "2026-11-30",
+   "last_checked": "2026-11-30"
+  },
+  {
+   "name": "Fixabike Fietsverhuur",
+   "place": "Renesse",
+   "region": "zeeland",
+   "url": "https://www.fixabike.nl/fietsen-huren-in-renesse/e-fatbike-huren-in-renesse/",
+   "electric_fat_bike_mentioned": "yes",
+   "first_seen": "2026-11-30",
+   "last_checked": "2026-11-30"
+  },
+  {
+   "name": "Died's Fietsverhuur",
+   "place": "Renesse",
+   "region": "zeeland",
+   "url": "https://diedsfietsverhuur.nl/product/fatbike-huren-renesse/",
+   "electric_fat_bike_mentioned": "yes",
+   "first_seen": "2026-11-30",
+   "last_checked": "2026-11-30"
+  },
+  {
+   "name": "Fiets aan Zee",
+   "place": "Renesse",
+   "region": "zeeland",
+   "url": "https://fietsaanzee.nl/",
+   "electric_fat_bike_mentioned": "yes",
+   "first_seen": "2026-11-30",
+   "last_checked": "2026-11-30"
+  },
+  {
+   "name": "Neptunus Fietsverhuur",
+   "place": "Cadzand",
+   "region": "zeeland",
+   "url": "https://cadzandbike.nl/",
+   "electric_fat_bike_mentioned": "unknown",
+   "first_seen": "2026-11-30",
+   "last_checked": "2026-11-30"
+  },
+  {
+   "name": "Fatbike Verhuur Brabant",
+   "place": "Raamsdonksveer",
+   "region": "brabant",
+   "url": "https://www.fatbikeverhuurbrabant.nl/",
+   "electric_fat_bike_mentioned": "yes",
+   "first_seen": "2026-11-30",
+   "last_checked": "2026-11-30"
+  },
+  {
+   "name": "Veluwe Specialist",
+   "place": "Garderen en Otterlo",
+   "region": "veluwe",
+   "url": "https://www.veluwespecialist.nl/mountainbiken-veluwe",
+   "electric_fat_bike_mentioned": "yes",
+   "first_seen": "2026-11-30",
+   "last_checked": "2026-11-30"
+  },
+  {
+   "name": "F.A.T. tour (FATtour)",
+   "place": "Lunteren, Ede en Wageningen",
+   "region": "veluwe",
+   "url": "https://www.fattour.nl/fatbike-huren-lunteren/",
+   "electric_fat_bike_mentioned": "yes",
+   "first_seen": "2026-11-30",
+   "last_checked": "2026-11-30"
+  },
+  {
+   "name": "VeluweActief Eerbeek",
+   "place": "Eerbeek",
+   "region": "veluwe",
+   "url": "https://veluweactief-eerbeek.nl/verhuur/fatbike/",
+   "electric_fat_bike_mentioned": "yes",
+   "first_seen": "2026-11-30",
+   "last_checked": "2026-11-30"
+  },
+  {
+   "name": "Rayci",
+   "place": "Apeldoorn",
+   "region": "veluwe",
+   "url": "https://www.rayci.nl/product/fatbike-verhuur/",
+   "electric_fat_bike_mentioned": "yes",
+   "first_seen": "2026-11-30",
+   "last_checked": "2026-11-30"
+  },
+  {
+   "name": "E-Chopper Huren Veluwe",
+   "place": "Veluwe",
+   "region": "veluwe",
+   "url": "https://www.e-chopperhurenveluwe.nl/e-fatbike",
+   "electric_fat_bike_mentioned": "yes",
+   "first_seen": "2026-11-30",
+   "last_checked": "2026-11-30"
+  },
+  {
+   "name": "Geerts Tweewielers",
+   "place": "Otterlo",
+   "region": "veluwe",
+   "url": "https://www.geerts-tweewielers.nl/fietsverhuur/",
+   "electric_fat_bike_mentioned": "unknown",
+   "first_seen": "2026-11-30",
+   "last_checked": "2026-11-30"
+  },
+  {
+   "name": "Fietsverhuur Zuid-Limburg",
+   "place": "Simpelveld",
+   "region": "limburg",
+   "url": "https://www.fietsverhuurzuidlimburg.nl/",
+   "electric_fat_bike_mentioned": "yes",
+   "first_seen": "2026-11-30",
+   "last_checked": "2026-11-30"
+  },
+  {
+   "name": "ValkBike",
+   "place": "Valkenburg",
+   "region": "limburg",
+   "url": "https://www.valkbike.nl/reserveren/",
+   "electric_fat_bike_mentioned": "unknown",
+   "first_seen": "2026-11-30",
+   "last_checked": "2026-11-30"
+  },
+  {
+   "name": "Scooterverhuur Valkenburg",
+   "place": "Schin op Geul",
+   "region": "limburg",
+   "url": "https://scooterverhuurvalkenburg.nl/fietsenverhuur",
+   "electric_fat_bike_mentioned": "unknown",
+   "first_seen": "2026-11-30",
+   "last_checked": "2026-11-30"
+  },
+  {
+   "name": "Marina Mookerplas",
+   "place": "Middelaar",
+   "region": "limburg",
+   "url": "https://www.marinamookerplas.com/fatbike-huren/",
+   "electric_fat_bike_mentioned": "yes",
+   "first_seen": "2026-11-30",
+   "last_checked": "2026-11-30"
+  },
+  {
+   "name": "E-Bike Verhuur Roermond",
+   "place": "Roermond",
+   "region": "limburg",
+   "url": "https://e-bikeverhuur-roermond.nl/",
+   "electric_fat_bike_mentioned": "unknown",
+   "first_seen": "2026-11-30",
+   "last_checked": "2026-11-30"
+  },
+  {
+   "name": "E-Chopper Verhuur Coevorden",
+   "place": "Coevorden",
+   "region": "drenthe",
+   "url": "https://reserveren.echopperverhuurcoevorden.nl/product/verhuur-e-choppers-en-fatbike/",
+   "electric_fat_bike_mentioned": "yes",
+   "first_seen": "2026-11-30",
+   "last_checked": "2026-11-30"
+  },
+  {
+   "name": "Touren in Drenthe (E-Chopper Touren in Drenthe)",
+   "place": "Weiteveen, nabij natuurgebied Bargerveen",
+   "region": "drenthe",
+   "url": "https://www.tourenindrenthe.nl/onze-voertuigen",
+   "electric_fat_bike_mentioned": "yes",
+   "first_seen": "2026-11-30",
+   "last_checked": "2026-11-30"
+  },
+  {
+   "name": "Cykel Fietsverhuur Frederiksoord",
+   "place": "Frederiksoord",
+   "region": "drenthe",
+   "url": "https://fietsverhuurfrederiksoord.nl/e-tours/e-tour-op-een-fatbike-beach-cruiser/",
+   "electric_fat_bike_mentioned": "yes",
+   "first_seen": "2026-11-30",
+   "last_checked": "2026-11-30"
+  },
+  {
+   "name": "Outdoor Drenthe",
+   "place": "Appelscha",
+   "region": "drenthe",
+   "url": "https://www.outdoor-drenthe.com/echopper/huren/friesland/drenthe/echopper-vragen/",
+   "electric_fat_bike_mentioned": "yes",
+   "first_seen": "2026-11-30",
+   "last_checked": "2026-11-30"
+  },
+  {
+   "name": "Fatbike Shopper",
+   "place": "Voorschoten",
+   "region": "landelijk",
+   "url": "https://fatbikeshopper.nl/fatbike-huren/",
+   "electric_fat_bike_mentioned": "yes",
+   "first_seen": "2026-11-30",
+   "last_checked": "2026-11-30"
+  },
+  {
+   "name": "1001 Uitjes op Wielen (1001concepten B.V.)",
+   "place": "Vianen",
+   "region": "landelijk",
+   "url": "https://www.1001uitjesopwielen.nl/toertochten/e-fatbike-huren-door-heel-nederland",
+   "electric_fat_bike_mentioned": "yes",
+   "first_seen": "2026-11-30",
+   "last_checked": "2026-11-30"
+  },
+  {
+   "name": "Amsterdamse Fietswinkel",
+   "place": "Amsterdam",
+   "region": "amsterdam",
+   "url": "https://amsterdamsefietswinkel.nl/bike_rental/website_booking.php?lang=en",
+   "electric_fat_bike_mentioned": "yes",
+   "first_seen": "2026-11-30",
+   "last_checked": "2026-11-30"
+  },
+  {
+   "name": "Scooters en Auto's Landsmeer",
+   "place": "Landsmeer",
+   "region": "amsterdam",
+   "url": "https://www.scooterslandsmeer.nl/service/fatbike/",
+   "electric_fat_bike_mentioned": "yes",
+   "first_seen": "2026-11-30",
+   "last_checked": "2026-11-30"
+  },
+  {
+   "name": "Sache Bikes",
+   "place": "Den Haag",
+   "region": "den-haag",
+   "url": "https://www.sachebikes.nl/fatbike-verhuur",
+   "electric_fat_bike_mentioned": "yes",
+   "first_seen": "2026-11-30",
+   "last_checked": "2026-11-30"
+  },
+  {
+   "name": "E-verhuur Woudenberg",
+   "place": "Woudenberg",
+   "region": "utrecht",
+   "url": "https://e-verhuurwoudenberg.nl/tweewielers/e-fatbike-huren/",
+   "electric_fat_bike_mentioned": "yes",
+   "first_seen": "2026-11-30",
+   "last_checked": "2026-11-30"
+  },
+  {
+   "name": "Van der Valk Hotel Utrecht (via Valk Exclusief)",
+   "place": "Utrecht",
+   "region": "utrecht",
+   "url": "https://www.valkexclusief.nl/faciliteiten/fietsen/",
+   "electric_fat_bike_mentioned": "yes",
+   "first_seen": "2026-11-30",
+   "last_checked": "2026-11-30"
+  },
+  {
+   "name": "City Tours Eindhoven",
+   "place": "Eindhoven",
+   "region": "eindhoven",
+   "url": "https://citytourseindhoven.com/en/tours/e-fatbike-tour-eindhoven-and-surroundings/",
+   "electric_fat_bike_mentioned": "yes",
+   "first_seen": "2026-11-30",
+   "last_checked": "2026-11-30"
+  },
+  {
+   "name": "E-Choppers Apeldoorn",
+   "place": "Apeldoorn",
+   "region": "apeldoorn",
+   "url": "https://e-choppersapeldoorn.nl/",
+   "electric_fat_bike_mentioned": "yes",
+   "first_seen": "2026-11-30",
+   "last_checked": "2026-11-30"
+  },
+  {
+   "name": "Hop & Go Nijmegen",
+   "place": "Nijmegen",
+   "region": "arnhem-nijmegen",
+   "url": "https://hopengonijmegen.nl/e-chopper-huren/e-fatbike-huren/",
+   "electric_fat_bike_mentioned": "yes",
+   "first_seen": "2026-11-30",
+   "last_checked": "2026-11-30"
+  },
+  {
+   "name": "Stal Westerwolde",
+   "place": "Vlagtwedde",
+   "region": "groningen",
+   "url": "https://www.stalwesterwolde.nl/verhuur/fatbike-huren-groningen/",
+   "electric_fat_bike_mentioned": "yes",
+   "first_seen": "2026-11-30",
+   "last_checked": "2026-11-30"
+  },
+  {
+   "name": "Hartje Haarlem",
+   "place": "Haarlem",
+   "region": "haarlem",
+   "url": "https://hartjehaarlem.nl/rentals/e-fatbikes/",
+   "electric_fat_bike_mentioned": "yes",
+   "first_seen": "2026-11-30",
+   "last_checked": "2026-11-30"
+  },
+  {
+   "name": "Urban Junkies",
+   "place": "Breda",
+   "region": "breda-tilburg",
+   "url": "https://urbanjunkies.nl/urban-ebikes",
+   "electric_fat_bike_mentioned": "yes",
+   "first_seen": "2026-11-30",
+   "last_checked": "2026-11-30"
+  },
+  {
+   "name": "Easy Retro Riding",
+   "place": "Maastricht",
+   "region": "maastricht",
+   "url": "https://www.easyretroriding.eu/verhuur-arrangementen-en-verkoop/verhuur",
+   "electric_fat_bike_mentioned": "yes",
+   "first_seen": "2026-11-30",
+   "last_checked": "2026-11-30"
+  },
+  {
+   "name": "MR Motus",
+   "place": "Emst",
+   "region": "hoge-veluwe",
+   "url": "https://mrmotus.nl/nl/huren/mr-e-fatbike-xl",
+   "electric_fat_bike_mentioned": "yes",
+   "first_seen": "2026-11-30",
+   "last_checked": "2026-11-30"
+  },
+  {
+   "name": "Bon Scooters Bonaire",
+   "place": "Kralendijk",
+   "region": "bonaire",
+   "url": "https://www.bonscootersbonaire.com/",
+   "electric_fat_bike_mentioned": "yes",
+   "first_seen": "2026-11-30",
+   "last_checked": "2026-11-30"
+  },
+  {
+   "name": "On Wheels Rental Bonaire",
+   "place": "Kralendijk",
+   "region": "bonaire",
+   "url": "https://www.onwheelsrentalbonaire.com/fatbike-rental-bonaire",
+   "electric_fat_bike_mentioned": "yes",
+   "first_seen": "2026-11-30",
+   "last_checked": "2026-11-30"
+  },
+  {
+   "name": "Scooters Bonaire",
+   "place": "Kralendijk",
+   "region": "bonaire",
+   "url": "https://scootersbonaire.com/en/",
+   "electric_fat_bike_mentioned": "yes",
+   "first_seen": "2026-11-30",
+   "last_checked": "2026-11-30"
+  }
+ ]
+}

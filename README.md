@@ -10,6 +10,7 @@ Price changes as they happen: https://rentfatbike.com/price-watch/
 - data/fatbikes.json: all bikes, with specs, price, list price, the metrics we compute, the source link and the check date.
 - data/fatbikes.csv: the same table, one row per bike, for spreadsheets.
 - data/price-history.csv: one row per bike per day a price was seen: date, bike_id, bike, currency, price, list_price, in_stock.
+- data/rental-providers.json and data/rental-providers.csv: fat bike rental providers in the Netherlands, each re-checked every day on its own site and listed only while its page mentions fat bikes for rent. Fields: name, place, region, url, electric_fat_bike_mentioned, first_seen, last_checked. No prices.
 
 A GitHub Action copies the files from https://rentfatbike.com/data/ every day and commits them when something changed. The files carry their own check date.
 

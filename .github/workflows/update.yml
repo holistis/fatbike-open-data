@@ -16,12 +16,12 @@ jobs:
       - name: Fetch the files from rentfatbike.com
         run: |
           set -e
-          for f in fatbikes.json fatbikes.csv price-history.csv; do
+          for f in fatbikes.json fatbikes.csv price-history.csv rental-providers.json rental-providers.csv; do
             curl -fsSL --max-time 60 -o "data/$f.new" "https://rentfatbike.com/data/$f"
             test -s "data/$f.new"
           done
           node -e "const j=JSON.parse(require('fs').readFileSync('data/fatbikes.json.new','utf8')); if(!Array.isArray(j.bikes)||j.bikes.length<5){console.error('too few bikes');process.exit(1)}"
-          for f in fatbikes.json fatbikes.csv price-history.csv; do mv "data/$f.new" "data/$f"; done
+          for f in fatbikes.json fatbikes.csv price-history.csv rental-providers.json rental-providers.csv; do mv "data/$f.new" "data/$f"; done
       - name: Commit when something changed
         run: |
           git config user.name "holistis"
