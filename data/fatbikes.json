@@ -2,7 +2,7 @@
  "name": "RentFatBike.com fat bike specs",
  "license": "CC BY 4.0, attribute to RentFatBike.com with a link to https://rentfatbike.com/",
  "note": "Figures are manufacturer claims from the product pages listed in source, checked on the date in checked. Not our own measurements. Range is a best case. whPer100 is battery Wh per 100 units of price, pricePerWh is price per Wh.",
- "checked": "2026-12-04",
+ "checked": "2026-12-05",
  "bikes": [
   {
    "id": "vivi-ace01",
@@ -30,7 +30,7 @@
    "weight_kg": null,
    "payload_kg": null,
    "source": "https://viviebikes.com/products/vivi-ace01-electric-bike-all-terrain-fat-tire-electric-bike",
-   "checked": "2026-12-04"
+   "checked": "2026-12-05"
   },
   {
    "id": "vivi-ace01-pro",
@@ -58,7 +58,7 @@
    "weight_kg": null,
    "payload_kg": null,
    "source": "https://viviebikes.com/products/vivi-ace01-pro-electric-bike-torque-sensor-fat-tire-electric-bike-with-app-control",
-   "checked": "2026-12-04"
+   "checked": "2026-12-05"
   },
   {
    "id": "vivi-ace07",
@@ -86,7 +86,7 @@
    "weight_kg": null,
    "payload_kg": null,
    "source": "https://viviebikes.com/products/vivi-ace07-electric-bike-commuter-fat-tire-electric-bike",
-   "checked": "2026-12-04"
+   "checked": "2026-12-05"
   },
   {
    "id": "vivi-ftg26",
@@ -114,7 +114,7 @@
    "weight_kg": null,
    "payload_kg": null,
    "source": "https://viviebikes.com/products/vivi-ftg26-electric-bike-long-range-fat-tire-electric-bike",
-   "checked": "2026-12-04"
+   "checked": "2026-12-05"
   },
   {
    "id": "himiway-d5-2",
@@ -140,7 +140,7 @@
    "weight_kg": null,
    "payload_kg": 181,
    "source": "https://himiwaybike.com/products/d5-2",
-   "checked": "2026-12-04"
+   "checked": "2026-12-05"
   },
   {
    "id": "himiway-d5-pro",
@@ -168,7 +168,7 @@
    "weight_kg": null,
    "payload_kg": 181,
    "source": "https://himiwaybike.com/products/all-terrain-electric-bike-d5pro",
-   "checked": "2026-12-04"
+   "checked": "2026-12-05"
   },
   {
    "id": "himiway-d7",
@@ -196,7 +196,7 @@
    "weight_kg": null,
    "payload_kg": 181,
    "source": "https://himiwaybike.com/products/himiway-d7-cobra-electric-hunting-bike",
-   "checked": "2026-12-04"
+   "checked": "2026-12-05"
   },
   {
    "id": "himiway-d7-pro",
@@ -223,7 +223,7 @@
    "weight_kg": null,
    "payload_kg": 181,
    "source": "https://himiwaybike.com/products/himiway-d7-pro-cobra-electric-hunting-bike",
-   "checked": "2026-12-04"
+   "checked": "2026-12-05"
   },
   {
    "id": "engwe-ep2-boost",
@@ -251,7 +251,7 @@
    "weight_kg": null,
    "payload_kg": null,
    "source": "https://engwe-bikes-eu.com/products/ep-2-boost",
-   "checked": "2026-12-04"
+   "checked": "2026-12-05"
   },
   {
    "id": "engwe-ep2-3-boost",
@@ -275,7 +275,7 @@
    "weight_kg": 32.3,
    "payload_kg": 150,
    "source": "https://engwe-bikes-eu.com/products/ep-2-3-0-boost",
-   "checked": "2026-12-04"
+   "checked": "2026-12-05"
   },
   {
    "id": "engwe-m20",
@@ -302,7 +302,7 @@
    "weight_kg": 34.8,
    "payload_kg": null,
    "source": "https://engwe-bikes-eu.com/products/m20",
-   "checked": "2026-12-04"
+   "checked": "2026-12-05"
   },
   {
    "id": "engwe-x26",
@@ -327,7 +327,7 @@
    "weight_kg": null,
    "payload_kg": null,
    "source": "https://engwe-bikes-eu.com/products/x26",
-   "checked": "2026-12-04"
+   "checked": "2026-12-05"
   },
   {
    "id": "kingbull-hunter",
@@ -355,7 +355,7 @@
    "weight_kg": 35,
    "payload_kg": 181,
    "source": "https://www.kingbullbike.com/products/kingbull-hunter-2-0s-mountain-fat-tire-electric-bike",
-   "checked": "2026-12-04"
+   "checked": "2026-12-05"
   },
   {
    "id": "kingbull-ranger",
@@ -382,7 +382,7 @@
    "weight_kg": 40,
    "payload_kg": 159,
    "source": "https://www.kingbullbike.com/products/kingbull-ranger-vintage-off-road-electric-bike",
-   "checked": "2026-12-04"
+   "checked": "2026-12-05"
   },
   {
    "id": "kingbull-literider",
@@ -409,7 +409,7 @@
    "weight_kg": 32.2,
    "payload_kg": 181,
    "source": "https://www.kingbullbike.com/products/kingbull-literider-2-0-all-terrain-folding-electric-fat-bike",
-   "checked": "2026-12-04"
+   "checked": "2026-12-05"
   },
   {
    "id": "kingbull-voyager",
@@ -436,7 +436,7 @@
    "weight_kg": 34.5,
    "payload_kg": 204,
    "source": "https://www.kingbullbike.com/products/kingbull-voyager2-0-fat-tire-electric-cargo-bike",
-   "checked": "2026-12-04"
+   "checked": "2026-12-05"
   },
   {
    "id": "engwe-l20",
@@ -463,7 +463,7 @@
    "weight_kg": null,
    "payload_kg": null,
    "source": "https://engwe-bikes-eu.com/products/l20",
-   "checked": "2026-12-04"
+   "checked": "2026-12-05"
   },
   {
    "id": "engwe-m1",
@@ -490,7 +490,7 @@
    "weight_kg": null,
    "payload_kg": null,
    "source": "https://engwe-bikes-eu.com/products/engwe-m1",
-   "checked": "2026-12-04"
+   "checked": "2026-12-05"
   },
   {
    "id": "engwe-l20-boost",
@@ -517,7 +517,7 @@
    "weight_kg": 34,
    "payload_kg": 120,
    "source": "https://engwe-bikes-eu.com/products/l20-boost",
-   "checked": "2026-12-04"
+   "checked": "2026-12-05"
   },
   {
    "id": "engwe-engine-pro-2",
@@ -543,7 +543,7 @@
    "weight_kg": 31.6,
    "payload_kg": 150,
    "source": "https://engwe-bikes-eu.com/products/engwe-engine-pro-2-0",
-   "checked": "2026-12-04"
+   "checked": "2026-12-05"
   },
   {
    "id": "engwe-ep2-pro",
@@ -570,7 +570,7 @@
    "weight_kg": 30,
    "payload_kg": 150,
    "source": "https://engwe-bikes-eu.com/products/ep-2-pro-upgraded-version-250w-folding-electric-mountain-bike",
-   "checked": "2026-12-04"
+   "checked": "2026-12-05"
   },
   {
    "id": "engwe-engine-x",
@@ -597,7 +597,7 @@
    "weight_kg": 31.7,
    "payload_kg": 150,
    "source": "https://engwe-bikes-eu.com/products/engine-x-250w-high-performance-electric-bike",
-   "checked": "2026-12-04"
+   "checked": "2026-12-05"
   },
   {
    "id": "engwe-e26",
@@ -623,7 +623,7 @@
    "weight_kg": 34.5,
    "payload_kg": 150,
    "source": "https://engwe-bikes-eu.com/products/engwe-e26",
-   "checked": "2026-12-04"
+   "checked": "2026-12-05"
   },
   {
    "id": "kingbull-expedition",
@@ -650,7 +650,7 @@
    "weight_kg": 42.6,
    "payload_kg": 159,
    "source": "https://www.kingbullbike.com/products/kingbull-expedition-all-terrain-moped-style-electric-bike",
-   "checked": "2026-12-04"
+   "checked": "2026-12-05"
   },
   {
    "id": "kingbull-rover2",
@@ -677,7 +677,7 @@
    "weight_kg": 36.3,
    "payload_kg": 181.4,
    "source": "https://www.kingbullbike.com/products/kingbull-rover2-0-all-terrain-full-suspension-electric-bike",
-   "checked": "2026-12-04"
+   "checked": "2026-12-05"
   },
   {
    "id": "kingbull-jumper-go",
@@ -704,7 +704,7 @@
    "weight_kg": 36.7,
    "payload_kg": 204.1,
    "source": "https://www.kingbullbike.com/products/jumper-go-20inch-electric-all-terrain-bike",
-   "checked": "2026-12-04"
+   "checked": "2026-12-05"
   },
   {
    "id": "kingbull-verve",
@@ -732,7 +732,7 @@
    "weight_kg": 34.9,
    "payload_kg": 204.1,
    "source": "https://www.kingbullbike.com/products/verve-folding-electric-bike",
-   "checked": "2026-12-04"
+   "checked": "2026-12-05"
   },
   {
    "id": "philodo-h8",
@@ -758,7 +758,7 @@
    "weight_kg": null,
    "payload_kg": 204,
    "source": "https://philodobikes.com/products/philodo-h8-60v-dual-motor-fat-tire-electric-bike-5000watt",
-   "checked": "2026-12-04"
+   "checked": "2026-12-05"
   },
   {
    "id": "philodo-h7-pro",
@@ -785,7 +785,7 @@
    "weight_kg": 29.9,
    "payload_kg": 150,
    "source": "https://philodobikes.com/products/philodo-h7pro-all-terrain-electric-fat-bike",
-   "checked": "2026-12-04"
+   "checked": "2026-12-05"
   },
   {
    "id": "philodo-forester",
@@ -811,7 +811,7 @@
    "weight_kg": null,
    "payload_kg": 150,
    "source": "https://philodobikes.com/products/philodo-forester-60v-dual-motor-electric-bike-full-suspension",
-   "checked": "2026-12-04"
+   "checked": "2026-12-05"
   },
   {
    "id": "philodo-falcon-20",
@@ -837,7 +837,7 @@
    "weight_kg": null,
    "payload_kg": 204,
    "source": "https://philodobikes.com/products/philodo-falcon-20-step-thru-fat-tire-electric-bike",
-   "checked": "2026-12-04"
+   "checked": "2026-12-05"
   }
  ]
 }
