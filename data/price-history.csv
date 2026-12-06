@@ -6,6 +6,7 @@ date,bike_id,bike,currency,price,list_price,in_stock
 2026-12-03,vivi-ace01,Vivi ACE01,USD,899.99,1399.99,yes
 2026-12-04,vivi-ace01,Vivi ACE01,USD,899.99,1399.99,yes
 2026-12-05,vivi-ace01,Vivi ACE01,USD,899.99,1399.99,yes
+2026-12-06,vivi-ace01,Vivi ACE01,USD,899.99,1399.99,yes
 2026-11-29,vivi-ace01-pro,Vivi ACE01 Pro,USD,849.99,1499.99,yes
 2026-11-30,vivi-ace01-pro,Vivi ACE01 Pro,USD,849.99,1499.99,yes
 2026-12-01,vivi-ace01-pro,Vivi ACE01 Pro,USD,849.99,1499.99,yes
@@ -13,6 +14,7 @@ date,bike_id,bike,currency,price,list_price,in_stock
 2026-12-03,vivi-ace01-pro,Vivi ACE01 Pro,USD,849.99,1499.99,yes
 2026-12-04,vivi-ace01-pro,Vivi ACE01 Pro,USD,849.99,1499.99,yes
 2026-12-05,vivi-ace01-pro,Vivi ACE01 Pro,USD,849.99,1499.99,yes
+2026-12-06,vivi-ace01-pro,Vivi ACE01 Pro,USD,849.99,1499.99,yes
 2026-11-29,vivi-ace07,Vivi ACE07,USD,899.99,1299.99,yes
 2026-11-30,vivi-ace07,Vivi ACE07,USD,899.99,1299.99,yes
 2026-12-01,vivi-ace07,Vivi ACE07,USD,899.99,1299.99,yes
@@ -20,6 +22,7 @@ date,bike_id,bike,currency,price,list_price,in_stock
 2026-12-03,vivi-ace07,Vivi ACE07,USD,899.99,1299.99,yes
 2026-12-04,vivi-ace07,Vivi ACE07,USD,899.99,1299.99,yes
 2026-12-05,vivi-ace07,Vivi ACE07,USD,899.99,1299.99,yes
+2026-12-06,vivi-ace07,Vivi ACE07,USD,899.99,1299.99,yes
 2026-11-29,vivi-ftg26,Vivi FTG26,USD,749.99,1099.99,yes
 2026-11-30,vivi-ftg26,Vivi FTG26,USD,749.99,1099.99,yes
 2026-12-01,vivi-ftg26,Vivi FTG26,USD,749.99,1099.99,yes
@@ -27,6 +30,7 @@ date,bike_id,bike,currency,price,list_price,in_stock
 2026-12-03,vivi-ftg26,Vivi FTG26,USD,749.99,1099.99,yes
 2026-12-04,vivi-ftg26,Vivi FTG26,USD,749.99,1099.99,yes
 2026-12-05,vivi-ftg26,Vivi FTG26,USD,749.99,1099.99,yes
+2026-12-06,vivi-ftg26,Vivi FTG26,USD,749.99,1099.99,yes
 2026-11-29,himiway-d5-2,Himiway D5 2.0,USD,1999,2199,yes
 2026-11-30,himiway-d5-2,Himiway D5 2.0,USD,1999,2199,yes
 2026-12-01,himiway-d5-2,Himiway D5 2.0,USD,1999,2199,yes
@@ -34,6 +38,7 @@ date,bike_id,bike,currency,price,list_price,in_stock
 2026-12-03,himiway-d5-2,Himiway D5 2.0,USD,1999,2199,yes
 2026-12-04,himiway-d5-2,Himiway D5 2.0,USD,1999,2199,yes
 2026-12-05,himiway-d5-2,Himiway D5 2.0,USD,1999,2199,yes
+2026-12-06,himiway-d5-2,Himiway D5 2.0,USD,1999,2199,yes
 2026-11-29,himiway-d5-pro,Himiway D5 Pro,USD,1999,2599,yes
 2026-11-30,himiway-d5-pro,Himiway D5 Pro,USD,1999,2599,yes
 2026-12-01,himiway-d5-pro,Himiway D5 Pro,USD,1999,2599,yes
@@ -41,6 +46,7 @@ date,bike_id,bike,currency,price,list_price,in_stock
 2026-12-03,himiway-d5-pro,Himiway D5 Pro,USD,1999,2599,yes
 2026-12-04,himiway-d5-pro,Himiway D5 Pro,USD,1999,2599,yes
 2026-12-05,himiway-d5-pro,Himiway D5 Pro,USD,1999,2599,yes
+2026-12-06,himiway-d5-pro,Himiway D5 Pro,USD,1999,2599,yes
 2026-11-29,himiway-d7,Himiway D7,USD,1999,2999,yes
 2026-11-30,himiway-d7,Himiway D7,USD,1999,2999,yes
 2026-12-01,himiway-d7,Himiway D7,USD,1999,2999,yes
@@ -48,6 +54,7 @@ date,bike_id,bike,currency,price,list_price,in_stock
 2026-12-03,himiway-d7,Himiway D7,USD,1999,2999,yes
 2026-12-04,himiway-d7,Himiway D7,USD,1999,2999,yes
 2026-12-05,himiway-d7,Himiway D7,USD,1999,2999,yes
+2026-12-06,himiway-d7,Himiway D7,USD,1999,2999,yes
 2026-11-29,himiway-d7-pro,Himiway D7 Pro,USD,3999,,yes
 2026-11-30,himiway-d7-pro,Himiway D7 Pro,USD,3999,,yes
 2026-12-01,himiway-d7-pro,Himiway D7 Pro,USD,3999,,yes
@@ -55,6 +62,7 @@ date,bike_id,bike,currency,price,list_price,in_stock
 2026-12-03,himiway-d7-pro,Himiway D7 Pro,USD,3999,,yes
 2026-12-04,himiway-d7-pro,Himiway D7 Pro,USD,3999,,yes
 2026-12-05,himiway-d7-pro,Himiway D7 Pro,USD,3999,,yes
+2026-12-06,himiway-d7-pro,Himiway D7 Pro,USD,3999,,yes
 2026-11-29,engwe-ep2-boost,ENGWE EP-2 Boost,EUR,1049,1199,yes
 2026-11-30,engwe-ep2-boost,ENGWE EP-2 Boost,EUR,1049,1199,yes
 2026-12-01,engwe-ep2-boost,ENGWE EP-2 Boost,EUR,1049,1199,yes
@@ -62,6 +70,7 @@ date,bike_id,bike,currency,price,list_price,in_stock
 2026-12-03,engwe-ep2-boost,ENGWE EP-2 Boost,EUR,1049,1199,yes
 2026-12-04,engwe-ep2-boost,ENGWE EP-2 Boost,EUR,1049,1199,yes
 2026-12-05,engwe-ep2-boost,ENGWE EP-2 Boost,EUR,1049,1199,yes
+2026-12-06,engwe-ep2-boost,ENGWE EP-2 Boost,EUR,1049,1199,yes
 2026-11-29,engwe-ep2-3-boost,ENGWE EP-2 3.0 Boost,EUR,1299,,yes
 2026-11-30,engwe-ep2-3-boost,ENGWE EP-2 3.0 Boost,EUR,1299,,yes
 2026-12-01,engwe-ep2-3-boost,ENGWE EP-2 3.0 Boost,EUR,1299,,yes
@@ -69,6 +78,7 @@ date,bike_id,bike,currency,price,list_price,in_stock
 2026-12-03,engwe-ep2-3-boost,ENGWE EP-2 3.0 Boost,EUR,1299,,yes
 2026-12-04,engwe-ep2-3-boost,ENGWE EP-2 3.0 Boost,EUR,1299,,yes
 2026-12-05,engwe-ep2-3-boost,ENGWE EP-2 3.0 Boost,EUR,1299,,yes
+2026-12-06,engwe-ep2-3-boost,ENGWE EP-2 3.0 Boost,EUR,1299,,yes
 2026-11-29,engwe-m20,ENGWE M20,EUR,1099,,yes
 2026-11-30,engwe-m20,ENGWE M20,EUR,1099,,yes
 2026-12-01,engwe-m20,ENGWE M20,EUR,1099,,yes
@@ -76,6 +86,7 @@ date,bike_id,bike,currency,price,list_price,in_stock
 2026-12-03,engwe-m20,ENGWE M20,EUR,1099,,yes
 2026-12-04,engwe-m20,ENGWE M20,EUR,1099,,yes
 2026-12-05,engwe-m20,ENGWE M20,EUR,1099,,yes
+2026-12-06,engwe-m20,ENGWE M20,EUR,1099,,yes
 2026-11-29,engwe-x26,ENGWE X26,EUR,1999,2199,yes
 2026-11-30,engwe-x26,ENGWE X26,EUR,1999,2199,yes
 2026-12-01,engwe-x26,ENGWE X26,EUR,1999,2199,yes
@@ -83,6 +94,7 @@ date,bike_id,bike,currency,price,list_price,in_stock
 2026-12-03,engwe-x26,ENGWE X26,EUR,1999,2199,yes
 2026-12-04,engwe-x26,ENGWE X26,EUR,1999,2199,yes
 2026-12-05,engwe-x26,ENGWE X26,EUR,1999,2199,yes
+2026-12-06,engwe-x26,ENGWE X26,EUR,1999,2199,yes
 2026-11-29,kingbull-hunter,Kingbull Hunter 2.0S,USD,949,1399,yes
 2026-11-30,kingbull-hunter,Kingbull Hunter 2.0S,USD,949,1399,yes
 2026-12-01,kingbull-hunter,Kingbull Hunter 2.0S,USD,949,1399,yes
@@ -90,6 +102,7 @@ date,bike_id,bike,currency,price,list_price,in_stock
 2026-12-03,kingbull-hunter,Kingbull Hunter 2.0S,USD,949,1399,yes
 2026-12-04,kingbull-hunter,Kingbull Hunter 2.0S,USD,949,1399,yes
 2026-12-05,kingbull-hunter,Kingbull Hunter 2.0S,USD,949,1399,yes
+2026-12-06,kingbull-hunter,Kingbull Hunter 2.0S,USD,949,1399,yes
 2026-11-29,kingbull-ranger,Kingbull Ranger,USD,749,1299,yes
 2026-11-30,kingbull-ranger,Kingbull Ranger,USD,749,1299,yes
 2026-12-01,kingbull-ranger,Kingbull Ranger,USD,749,1299,yes
@@ -97,6 +110,7 @@ date,bike_id,bike,currency,price,list_price,in_stock
 2026-12-03,kingbull-ranger,Kingbull Ranger,USD,749,1299,yes
 2026-12-04,kingbull-ranger,Kingbull Ranger,USD,749,1299,yes
 2026-12-05,kingbull-ranger,Kingbull Ranger,USD,749,1299,yes
+2026-12-06,kingbull-ranger,Kingbull Ranger,USD,749,1299,yes
 2026-11-29,kingbull-literider,Kingbull Literider 2.0,USD,979,1399,yes
 2026-11-30,kingbull-literider,Kingbull Literider 2.0,USD,979,1399,yes
 2026-12-01,kingbull-literider,Kingbull Literider 2.0,USD,979,1399,yes
@@ -104,6 +118,7 @@ date,bike_id,bike,currency,price,list_price,in_stock
 2026-12-03,kingbull-literider,Kingbull Literider 2.0,USD,979,1399,yes
 2026-12-04,kingbull-literider,Kingbull Literider 2.0,USD,979,1399,yes
 2026-12-05,kingbull-literider,Kingbull Literider 2.0,USD,979,1399,yes
+2026-12-06,kingbull-literider,Kingbull Literider 2.0,USD,979,1399,yes
 2026-11-29,kingbull-voyager,Kingbull Voyager 2.0,USD,1199,1499,yes
 2026-11-30,kingbull-voyager,Kingbull Voyager 2.0,USD,1199,1499,yes
 2026-12-01,kingbull-voyager,Kingbull Voyager 2.0,USD,1199,1499,yes
@@ -111,6 +126,7 @@ date,bike_id,bike,currency,price,list_price,in_stock
 2026-12-03,kingbull-voyager,Kingbull Voyager 2.0,USD,1199,1499,yes
 2026-12-04,kingbull-voyager,Kingbull Voyager 2.0,USD,1199,1499,yes
 2026-12-05,kingbull-voyager,Kingbull Voyager 2.0,USD,1199,1499,yes
+2026-12-06,kingbull-voyager,Kingbull Voyager 2.0,USD,1199,1499,yes
 2026-11-29,engwe-l20,ENGWE L20,EUR,1099,,no
 2026-11-30,engwe-l20,ENGWE L20,EUR,1099,,no
 2026-12-01,engwe-l20,ENGWE L20,EUR,1099,,no
@@ -118,6 +134,7 @@ date,bike_id,bike,currency,price,list_price,in_stock
 2026-12-03,engwe-l20,ENGWE L20,EUR,1099,,no
 2026-12-04,engwe-l20,ENGWE L20,EUR,1099,,no
 2026-12-05,engwe-l20,ENGWE L20,EUR,1099,,no
+2026-12-06,engwe-l20,ENGWE L20,EUR,1099,,no
 2026-11-29,engwe-m1,ENGWE M1,EUR,1099,,yes
 2026-11-30,engwe-m1,ENGWE M1,EUR,1099,,yes
 2026-12-01,engwe-m1,ENGWE M1,EUR,1099,,yes
@@ -125,6 +142,7 @@ date,bike_id,bike,currency,price,list_price,in_stock
 2026-12-03,engwe-m1,ENGWE M1,EUR,1099,,yes
 2026-12-04,engwe-m1,ENGWE M1,EUR,1099,,yes
 2026-12-05,engwe-m1,ENGWE M1,EUR,1099,,yes
+2026-12-06,engwe-m1,ENGWE M1,EUR,1099,,yes
 2026-11-29,engwe-l20-boost,ENGWE L20 Boost,EUR,1149,,yes
 2026-11-30,engwe-l20-boost,ENGWE L20 Boost,EUR,1149,,yes
 2026-12-01,engwe-l20-boost,ENGWE L20 Boost,EUR,1149,,yes
@@ -132,6 +150,7 @@ date,bike_id,bike,currency,price,list_price,in_stock
 2026-12-03,engwe-l20-boost,ENGWE L20 Boost,EUR,1149,,yes
 2026-12-04,engwe-l20-boost,ENGWE L20 Boost,EUR,1149,,yes
 2026-12-05,engwe-l20-boost,ENGWE L20 Boost,EUR,1149,,yes
+2026-12-06,engwe-l20-boost,ENGWE L20 Boost,EUR,1149,,yes
 2026-11-29,engwe-engine-pro-2,ENGWE Engine Pro 2.0,EUR,1399,1499,yes
 2026-11-30,engwe-engine-pro-2,ENGWE Engine Pro 2.0,EUR,1399,1499,yes
 2026-12-01,engwe-engine-pro-2,ENGWE Engine Pro 2.0,EUR,1399,1499,yes
@@ -139,6 +158,7 @@ date,bike_id,bike,currency,price,list_price,in_stock
 2026-12-03,engwe-engine-pro-2,ENGWE Engine Pro 2.0,EUR,1399,1499,yes
 2026-12-04,engwe-engine-pro-2,ENGWE Engine Pro 2.0,EUR,1399,1499,yes
 2026-12-05,engwe-engine-pro-2,ENGWE Engine Pro 2.0,EUR,1399,1499,yes
+2026-12-06,engwe-engine-pro-2,ENGWE Engine Pro 2.0,EUR,1399,1499,yes
 2026-11-29,engwe-ep2-pro,ENGWE EP-2 Pro,EUR,1049,1099,yes
 2026-11-29,engwe-ep2-pro,ENGWE EP-2 Pro,EUR,1099,,no
 2026-11-30,engwe-ep2-pro,ENGWE EP-2 Pro,EUR,1099,,no
@@ -147,6 +167,7 @@ date,bike_id,bike,currency,price,list_price,in_stock
 2026-12-03,engwe-ep2-pro,ENGWE EP-2 Pro,EUR,1099,,no
 2026-12-04,engwe-ep2-pro,ENGWE EP-2 Pro,EUR,1099,,no
 2026-12-05,engwe-ep2-pro,ENGWE EP-2 Pro,EUR,1099,,no
+2026-12-06,engwe-ep2-pro,ENGWE EP-2 Pro,EUR,1099,,no
 2026-11-29,engwe-engine-x,ENGWE Engine X,EUR,1299,,yes
 2026-11-30,engwe-engine-x,ENGWE Engine X,EUR,1299,,yes
 2026-12-01,engwe-engine-x,ENGWE Engine X,EUR,1299,,yes
@@ -154,6 +175,7 @@ date,bike_id,bike,currency,price,list_price,in_stock
 2026-12-03,engwe-engine-x,ENGWE Engine X,EUR,1299,,yes
 2026-12-04,engwe-engine-x,ENGWE Engine X,EUR,1299,,yes
 2026-12-05,engwe-engine-x,ENGWE Engine X,EUR,1299,,yes
+2026-12-06,engwe-engine-x,ENGWE Engine X,EUR,1299,,yes
 2026-11-29,engwe-e26,ENGWE E26,EUR,1499,,yes
 2026-11-30,engwe-e26,ENGWE E26,EUR,1499,,yes
 2026-12-01,engwe-e26,ENGWE E26,EUR,1499,,yes
@@ -161,6 +183,7 @@ date,bike_id,bike,currency,price,list_price,in_stock
 2026-12-03,engwe-e26,ENGWE E26,EUR,1499,,yes
 2026-12-04,engwe-e26,ENGWE E26,EUR,1499,,yes
 2026-12-05,engwe-e26,ENGWE E26,EUR,1499,,yes
+2026-12-06,engwe-e26,ENGWE E26,EUR,1499,,yes
 2026-11-29,kingbull-expedition,Kingbull Expedition,USD,1199,1699,yes
 2026-11-30,kingbull-expedition,Kingbull Expedition,USD,1199,1699,yes
 2026-12-01,kingbull-expedition,Kingbull Expedition,USD,1199,1699,yes
@@ -168,6 +191,7 @@ date,bike_id,bike,currency,price,list_price,in_stock
 2026-12-03,kingbull-expedition,Kingbull Expedition,USD,1199,1699,yes
 2026-12-04,kingbull-expedition,Kingbull Expedition,USD,1199,1699,yes
 2026-12-05,kingbull-expedition,Kingbull Expedition,USD,1199,1699,yes
+2026-12-06,kingbull-expedition,Kingbull Expedition,USD,1199,1699,yes
 2026-11-29,kingbull-rover2,Kingbull Rover 2.0,USD,1299,1699,yes
 2026-11-30,kingbull-rover2,Kingbull Rover 2.0,USD,1299,1699,yes
 2026-12-01,kingbull-rover2,Kingbull Rover 2.0,USD,1299,1699,yes
@@ -175,6 +199,7 @@ date,bike_id,bike,currency,price,list_price,in_stock
 2026-12-03,kingbull-rover2,Kingbull Rover 2.0,USD,1299,1699,yes
 2026-12-04,kingbull-rover2,Kingbull Rover 2.0,USD,1299,1699,yes
 2026-12-05,kingbull-rover2,Kingbull Rover 2.0,USD,1299,1699,yes
+2026-12-06,kingbull-rover2,Kingbull Rover 2.0,USD,1299,1699,yes
 2026-11-29,kingbull-jumper-go,Kingbull Jumper Go,USD,1249,1899,yes
 2026-11-30,kingbull-jumper-go,Kingbull Jumper Go,USD,1249,1899,yes
 2026-12-01,kingbull-jumper-go,Kingbull Jumper Go,USD,1249,1899,yes
@@ -182,6 +207,7 @@ date,bike_id,bike,currency,price,list_price,in_stock
 2026-12-03,kingbull-jumper-go,Kingbull Jumper Go,USD,1249,1899,yes
 2026-12-04,kingbull-jumper-go,Kingbull Jumper Go,USD,1249,1899,yes
 2026-12-05,kingbull-jumper-go,Kingbull Jumper Go,USD,1249,1899,yes
+2026-12-06,kingbull-jumper-go,Kingbull Jumper Go,USD,1249,1899,yes
 2026-11-29,kingbull-verve,Kingbull Verve,USD,1199,1799,yes
 2026-11-30,kingbull-verve,Kingbull Verve,USD,1199,1799,yes
 2026-12-01,kingbull-verve,Kingbull Verve,USD,1199,1799,yes
@@ -189,27 +215,32 @@ date,bike_id,bike,currency,price,list_price,in_stock
 2026-12-03,kingbull-verve,Kingbull Verve,USD,1199,1799,yes
 2026-12-04,kingbull-verve,Kingbull Verve,USD,1199,1799,yes
 2026-12-05,kingbull-verve,Kingbull Verve,USD,1199,1799,yes
+2026-12-06,kingbull-verve,Kingbull Verve,USD,1199,1799,yes
 2026-11-30,philodo-h8,Philodo H8 60V,USD,1299,,yes
 2026-12-01,philodo-h8,Philodo H8 60V,USD,1299,,yes
 2026-12-02,philodo-h8,Philodo H8 60V,USD,1299,,yes
 2026-12-03,philodo-h8,Philodo H8 60V,USD,1299,,yes
 2026-12-04,philodo-h8,Philodo H8 60V,USD,1299,,yes
 2026-12-05,philodo-h8,Philodo H8 60V,USD,1299,,yes
+2026-12-06,philodo-h8,Philodo H8 60V,USD,1299,,yes
 2026-11-30,philodo-h7-pro,Philodo H7 Pro,USD,999,1399,no
 2026-12-01,philodo-h7-pro,Philodo H7 Pro,USD,999,1399,no
 2026-12-02,philodo-h7-pro,Philodo H7 Pro,USD,999,1399,no
 2026-12-03,philodo-h7-pro,Philodo H7 Pro,USD,999,1399,no
 2026-12-04,philodo-h7-pro,Philodo H7 Pro,USD,999,1399,no
 2026-12-05,philodo-h7-pro,Philodo H7 Pro,USD,999,1399,no
+2026-12-06,philodo-h7-pro,Philodo H7 Pro,USD,999,1399,no
 2026-11-30,philodo-forester,Philodo Forester 60V,USD,1399,,yes
 2026-12-01,philodo-forester,Philodo Forester 60V,USD,1399,,yes
 2026-12-02,philodo-forester,Philodo Forester 60V,USD,1399,,yes
 2026-12-03,philodo-forester,Philodo Forester 60V,USD,1399,,yes
 2026-12-04,philodo-forester,Philodo Forester 60V,USD,1399,,yes
 2026-12-05,philodo-forester,Philodo Forester 60V,USD,1399,,yes
+2026-12-06,philodo-forester,Philodo Forester 60V,USD,1399,,yes
 2026-11-30,philodo-falcon-20,Philodo Falcon 20 Step-Thru,USD,1599,,yes
 2026-12-01,philodo-falcon-20,Philodo Falcon 20 Step-Thru,USD,1599,,yes
 2026-12-02,philodo-falcon-20,Philodo Falcon 20 Step-Thru,USD,1599,,yes
 2026-12-03,philodo-falcon-20,Philodo Falcon 20 Step-Thru,USD,1599,,yes
 2026-12-04,philodo-falcon-20,Philodo Falcon 20 Step-Thru,USD,1599,,yes
 2026-12-05,philodo-falcon-20,Philodo Falcon 20 Step-Thru,USD,1599,,yes
+2026-12-06,philodo-falcon-20,Philodo Falcon 20 Step-Thru,USD,1599,,yes
