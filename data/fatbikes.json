@@ -2,7 +2,7 @@
  "name": "RentFatBike.com fat bike specs",
  "license": "CC BY 4.0, attribute to RentFatBike.com with a link to https://rentfatbike.com/",
  "note": "Figures are manufacturer claims from the product pages listed in source, checked on the date in checked. Not our own measurements. Range is a best case. whPer100 is battery Wh per 100 units of price, pricePerWh is price per Wh.",
- "checked": "2026-12-07",
+ "checked": "2027-01-01",
  "bikes": [
   {
    "id": "vivi-ace01",
@@ -30,7 +30,7 @@
    "weight_kg": null,
    "payload_kg": null,
    "source": "https://viviebikes.com/products/vivi-ace01-electric-bike-all-terrain-fat-tire-electric-bike",
-   "checked": "2026-12-07"
+   "checked": "2027-01-01"
   },
   {
    "id": "vivi-ace01-pro",
@@ -58,7 +58,7 @@
    "weight_kg": null,
    "payload_kg": null,
    "source": "https://viviebikes.com/products/vivi-ace01-pro-electric-bike-torque-sensor-fat-tire-electric-bike-with-app-control",
-   "checked": "2026-12-07"
+   "checked": "2027-01-01"
   },
   {
    "id": "vivi-ace07",
@@ -67,12 +67,12 @@
    "merchant": "Vivi Ebike",
    "market": "us",
    "currency": "USD",
-   "price": 899.99,
+   "price": 799.99,
    "listPrice": 1299.99,
-   "whPer100": 80,
-   "nmPer100": 10,
-   "pricePerWh": 1.25,
-   "discountPct": 31,
+   "whPer100": 90,
+   "nmPer100": 11.3,
+   "pricePerWh": 1.11,
+   "discountPct": 38,
    "motor": "1500 W peak rear hub",
    "torque_nm": 90,
    "battery_wh": 720,
@@ -86,7 +86,7 @@
    "weight_kg": null,
    "payload_kg": null,
    "source": "https://viviebikes.com/products/vivi-ace07-electric-bike-commuter-fat-tire-electric-bike",
-   "checked": "2026-12-07"
+   "checked": "2027-01-01"
   },
   {
    "id": "vivi-ftg26",
@@ -95,12 +95,12 @@
    "merchant": "Vivi Ebike",
    "market": "us",
    "currency": "USD",
-   "price": 749.99,
+   "price": 699.99,
    "listPrice": 1099.99,
-   "whPer100": 115.2,
-   "nmPer100": 11.3,
-   "pricePerWh": 0.87,
-   "discountPct": 32,
+   "whPer100": 123.4,
+   "nmPer100": 12.1,
+   "pricePerWh": 0.81,
+   "discountPct": 36,
    "motor": "1000 W peak rear hub",
    "torque_nm": 85,
    "battery_wh": 864,
@@ -114,7 +114,7 @@
    "weight_kg": null,
    "payload_kg": null,
    "source": "https://viviebikes.com/products/vivi-ftg26-electric-bike-long-range-fat-tire-electric-bike",
-   "checked": "2026-12-07"
+   "checked": "2027-01-01"
   },
   {
    "id": "himiway-d5-2",
@@ -140,7 +140,7 @@
    "weight_kg": null,
    "payload_kg": 181,
    "source": "https://himiwaybike.com/products/d5-2",
-   "checked": "2026-12-07"
+   "checked": "2027-01-01"
   },
   {
    "id": "himiway-d5-pro",
@@ -149,12 +149,12 @@
    "merchant": "Himiway",
    "market": "us",
    "currency": "USD",
-   "price": 1999,
+   "price": 1599,
    "listPrice": 2599,
-   "whPer100": 48,
-   "nmPer100": 6.5,
-   "pricePerWh": 2.08,
-   "discountPct": 23,
+   "whPer100": 60,
+   "nmPer100": 8.1,
+   "pricePerWh": 1.67,
+   "discountPct": 38,
    "motor": "500 W torque-sensing mid-drive (1300 W peak)",
    "torque_nm": 130,
    "battery_wh": 960,
@@ -168,7 +168,7 @@
    "weight_kg": null,
    "payload_kg": 181,
    "source": "https://himiwaybike.com/products/all-terrain-electric-bike-d5pro",
-   "checked": "2026-12-07"
+   "checked": "2027-01-01"
   },
   {
    "id": "himiway-d7",
@@ -196,7 +196,7 @@
    "weight_kg": null,
    "payload_kg": 181,
    "source": "https://himiwaybike.com/products/himiway-d7-cobra-electric-hunting-bike",
-   "checked": "2026-12-07"
+   "checked": "2027-01-01"
   },
   {
    "id": "himiway-d7-pro",
@@ -205,11 +205,12 @@
    "merchant": "Himiway",
    "market": "us",
    "currency": "USD",
-   "price": 3999,
-   "listPrice": null,
-   "whPer100": 24,
-   "nmPer100": 4,
-   "pricePerWh": 4.17,
+   "price": 3499,
+   "listPrice": 3999,
+   "whPer100": 27.4,
+   "nmPer100": 4.6,
+   "pricePerWh": 3.64,
+   "discountPct": 13,
    "motor": "1000 W Bafang mid-drive (1300 W peak)",
    "torque_nm": 160,
    "battery_wh": 960,
@@ -223,7 +224,7 @@
    "weight_kg": null,
    "payload_kg": 181,
    "source": "https://himiwaybike.com/products/himiway-d7-pro-cobra-electric-hunting-bike",
-   "checked": "2026-12-07"
+   "checked": "2027-01-01"
   },
   {
    "id": "finbike-eb8",
@@ -232,10 +233,10 @@
    "merchant": "Finbike",
    "market": "eu",
    "currency": "EUR",
-   "price": 1048,
+   "price": 1148,
    "listPrice": null,
-   "whPer100": 68.7,
-   "pricePerWh": 1.46,
+   "whPer100": 62.7,
+   "pricePerWh": 1.59,
    "motor": "250 W",
    "torque_nm": null,
    "battery_wh": 720,
@@ -440,7 +441,7 @@
    "weight_kg": null,
    "payload_kg": null,
    "source": "https://engwe-bikes-eu.com/products/ep-2-boost",
-   "checked": "2026-12-07"
+   "checked": "2027-01-01"
   },
   {
    "id": "engwe-ep2-3-boost",
@@ -464,7 +465,7 @@
    "weight_kg": 32.3,
    "payload_kg": 150,
    "source": "https://engwe-bikes-eu.com/products/ep-2-3-0-boost",
-   "checked": "2026-12-07"
+   "checked": "2027-01-01"
   },
   {
    "id": "engwe-m20",
@@ -491,7 +492,7 @@
    "weight_kg": 34.8,
    "payload_kg": null,
    "source": "https://engwe-bikes-eu.com/products/m20",
-   "checked": "2026-12-07"
+   "checked": "2027-01-01"
   },
   {
    "id": "engwe-x26",
@@ -516,7 +517,7 @@
    "weight_kg": null,
    "payload_kg": null,
    "source": "https://engwe-bikes-eu.com/products/x26",
-   "checked": "2026-12-07"
+   "checked": "2027-01-01"
   },
   {
    "id": "kingbull-hunter",
@@ -544,7 +545,7 @@
    "weight_kg": 35,
    "payload_kg": 181,
    "source": "https://www.kingbullbike.com/products/kingbull-hunter-2-0s-mountain-fat-tire-electric-bike",
-   "checked": "2026-12-07"
+   "checked": "2027-01-01"
   },
   {
    "id": "kingbull-ranger",
@@ -553,11 +554,11 @@
    "merchant": "Kingbull",
    "market": "us",
    "currency": "USD",
-   "price": 749,
+   "price": 799,
    "listPrice": 1299,
-   "whPer100": 115.4,
-   "pricePerWh": 0.87,
-   "discountPct": 42,
+   "whPer100": 108.1,
+   "pricePerWh": 0.92,
+   "discountPct": 38,
    "motor": "750 W brushless rear hub (1300 W peak)",
    "torque_nm": null,
    "battery_wh": 864,
@@ -571,7 +572,7 @@
    "weight_kg": 40,
    "payload_kg": 159,
    "source": "https://www.kingbullbike.com/products/kingbull-ranger-vintage-off-road-electric-bike",
-   "checked": "2026-12-07"
+   "checked": "2027-01-01"
   },
   {
    "id": "kingbull-literider",
@@ -598,7 +599,7 @@
    "weight_kg": 32.2,
    "payload_kg": 181,
    "source": "https://www.kingbullbike.com/products/kingbull-literider-2-0-all-terrain-folding-electric-fat-bike",
-   "checked": "2026-12-07"
+   "checked": "2027-01-01"
   },
   {
    "id": "kingbull-voyager",
@@ -625,7 +626,7 @@
    "weight_kg": 34.5,
    "payload_kg": 204,
    "source": "https://www.kingbullbike.com/products/kingbull-voyager2-0-fat-tire-electric-cargo-bike",
-   "checked": "2026-12-07"
+   "checked": "2027-01-01"
   },
   {
    "id": "engwe-l20",
@@ -652,7 +653,7 @@
    "weight_kg": null,
    "payload_kg": null,
    "source": "https://engwe-bikes-eu.com/products/l20",
-   "checked": "2026-12-07"
+   "checked": "2027-01-01"
   },
   {
    "id": "engwe-m1",
@@ -679,7 +680,7 @@
    "weight_kg": null,
    "payload_kg": null,
    "source": "https://engwe-bikes-eu.com/products/engwe-m1",
-   "checked": "2026-12-07"
+   "checked": "2027-01-01"
   },
   {
    "id": "engwe-l20-boost",
@@ -706,7 +707,7 @@
    "weight_kg": 34,
    "payload_kg": 120,
    "source": "https://engwe-bikes-eu.com/products/l20-boost",
-   "checked": "2026-12-07"
+   "checked": "2027-01-01"
   },
   {
    "id": "engwe-engine-pro-2",
@@ -732,7 +733,7 @@
    "weight_kg": 31.6,
    "payload_kg": 150,
    "source": "https://engwe-bikes-eu.com/products/engwe-engine-pro-2-0",
-   "checked": "2026-12-07"
+   "checked": "2027-01-01"
   },
   {
    "id": "engwe-ep2-pro",
@@ -759,7 +760,7 @@
    "weight_kg": 30,
    "payload_kg": 150,
    "source": "https://engwe-bikes-eu.com/products/ep-2-pro-upgraded-version-250w-folding-electric-mountain-bike",
-   "checked": "2026-12-07"
+   "checked": "2027-01-01"
   },
   {
    "id": "engwe-engine-x",
@@ -786,7 +787,7 @@
    "weight_kg": 31.7,
    "payload_kg": 150,
    "source": "https://engwe-bikes-eu.com/products/engine-x-250w-high-performance-electric-bike",
-   "checked": "2026-12-07"
+   "checked": "2027-01-01"
   },
   {
    "id": "engwe-e26",
@@ -812,7 +813,7 @@
    "weight_kg": 34.5,
    "payload_kg": 150,
    "source": "https://engwe-bikes-eu.com/products/engwe-e26",
-   "checked": "2026-12-07"
+   "checked": "2027-01-01"
   },
   {
    "id": "kingbull-expedition",
@@ -839,7 +840,7 @@
    "weight_kg": 42.6,
    "payload_kg": 159,
    "source": "https://www.kingbullbike.com/products/kingbull-expedition-all-terrain-moped-style-electric-bike",
-   "checked": "2026-12-07"
+   "checked": "2027-01-01"
   },
   {
    "id": "kingbull-rover2",
@@ -866,7 +867,7 @@
    "weight_kg": 36.3,
    "payload_kg": 181.4,
    "source": "https://www.kingbullbike.com/products/kingbull-rover2-0-all-terrain-full-suspension-electric-bike",
-   "checked": "2026-12-07"
+   "checked": "2027-01-01"
   },
   {
    "id": "kingbull-jumper-go",
@@ -875,11 +876,11 @@
    "merchant": "Kingbull",
    "market": "us",
    "currency": "USD",
-   "price": 1249,
+   "price": 1349,
    "listPrice": 1899,
-   "whPer100": 76.9,
-   "pricePerWh": 1.3,
-   "discountPct": 34,
+   "whPer100": 71.2,
+   "pricePerWh": 1.41,
+   "discountPct": 29,
    "motor": "750 W Bafang hub",
    "torque_nm": null,
    "battery_wh": 960,
@@ -893,7 +894,7 @@
    "weight_kg": 36.7,
    "payload_kg": 204.1,
    "source": "https://www.kingbullbike.com/products/jumper-go-20inch-electric-all-terrain-bike",
-   "checked": "2026-12-07"
+   "checked": "2027-01-01"
   },
   {
    "id": "kingbull-verve",
@@ -902,12 +903,12 @@
    "merchant": "Kingbull",
    "market": "us",
    "currency": "USD",
-   "price": 1199,
+   "price": 1299,
    "listPrice": 1799,
-   "whPer100": 80.1,
-   "nmPer100": 7.5,
-   "pricePerWh": 1.25,
-   "discountPct": 33,
+   "whPer100": 73.9,
+   "nmPer100": 6.9,
+   "pricePerWh": 1.35,
+   "discountPct": 28,
    "motor": "750 W Bafang rear hub (1400 W peak)",
    "torque_nm": 90,
    "battery_wh": 960,
@@ -921,7 +922,7 @@
    "weight_kg": 34.9,
    "payload_kg": 204.1,
    "source": "https://www.kingbullbike.com/products/verve-folding-electric-bike",
-   "checked": "2026-12-07"
+   "checked": "2027-01-01"
   },
   {
    "id": "philodo-h8",
@@ -947,7 +948,7 @@
    "weight_kg": null,
    "payload_kg": 204,
    "source": "https://philodobikes.com/products/philodo-h8-60v-dual-motor-fat-tire-electric-bike-5000watt",
-   "checked": "2026-12-07"
+   "checked": "2027-01-01"
   },
   {
    "id": "philodo-h7-pro",
@@ -974,7 +975,7 @@
    "weight_kg": 29.9,
    "payload_kg": 150,
    "source": "https://philodobikes.com/products/philodo-h7pro-all-terrain-electric-fat-bike",
-   "checked": "2026-12-07"
+   "checked": "2027-01-01"
   },
   {
    "id": "philodo-forester",
@@ -983,10 +984,11 @@
    "merchant": "Philodo",
    "market": "us",
    "currency": "USD",
-   "price": 1399,
-   "listPrice": null,
-   "whPer100": 107.2,
-   "pricePerWh": 0.93,
+   "price": 1199,
+   "listPrice": 1399,
+   "whPer100": 125.1,
+   "pricePerWh": 0.8,
+   "discountPct": 14,
    "motor": "2 x 2000 W dual motor (5000 W peak), 2 x 105 Nm",
    "torque_nm": null,
    "battery_wh": 1500,
@@ -1000,7 +1002,7 @@
    "weight_kg": null,
    "payload_kg": 150,
    "source": "https://philodobikes.com/products/philodo-forester-60v-dual-motor-electric-bike-full-suspension",
-   "checked": "2026-12-07"
+   "checked": "2027-01-01"
   },
   {
    "id": "philodo-falcon-20",
@@ -1026,7 +1028,7 @@
    "weight_kg": null,
    "payload_kg": 204,
    "source": "https://philodobikes.com/products/philodo-falcon-20-step-thru-fat-tire-electric-bike",
-   "checked": "2026-12-07"
+   "checked": "2027-01-01"
   }
  ]
 }
